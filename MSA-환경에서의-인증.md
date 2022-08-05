@@ -385,4 +385,4 @@ public class JwtRefreshInterceptor implements ClientHttpRequestInterceptor {
 * [Base64 왜 사용하는 걸까요?](https://okky.kr/article/276104)
 * [JWT algorithm: HS256, RS256](https://medium.com/jongho-developer/jwt-algorithm-hs256-rs256-1ab9f833c486)
 * [스프링부트 시큐리티 & JWT 강의](https://www.inflearn.com/course/스프링부트-시큐리티)
-* jwt.io
+* [jwt.io](jwt.io)
